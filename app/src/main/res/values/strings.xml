@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Lab11</string>
+    
+    <!-- Main Activity -->
+    <string name="main_title">Лабораторная работа</string>
+    <string name="btn_toast">Toast уведомление</string>
+    <string name="btn_notifications">Push уведомления</string>
+    <string name="btn_localization">Локализация</string>
+    
+    <!-- Notification Activity -->
+    <string name="notification_activity_title">Push уведомления</string>
+    <string name="btn_simple_notification">Простое уведомление</string>
+    <string name="btn_notification_with_action">Уведомление с действием</string>
+    <string name="btn_notification_with_buttons">Уведомление с кнопками</string>
+    <string name="btn_high_priority_notification">Уведомление высокого приоритета</string>
+    
+    <!-- Notification Channel -->
+    <string name="channel_name">Lab11 Channel</string>
+    <string name="channel_description">Канал для уведомлений Lab11</string>
+    
+    <!-- Notification Content -->
+    <string name="notification_title">Title notification</string>
+    <string name="notification_text">Text notification</string>
+    <string name="high_priority_title">Важное уведомление</string>
+    <string name="high_priority_text">Это уведомление с высоким приоритетом</string>
+    <string name="action_ok">Ok</string>
+    <string name="action_close">Close</string>
+    
+    <!-- Localization Activity -->
+    <string name="localization_title">Локализация приложения</string>
+    <string name="localization_text_1">Этот текст будет отображаться на языке системы</string>
+    <string name="localization_text_2">Если устройство настроено на английский язык, здесь будет английский текст</string>
+    <string name="localization_text_3">Если устройство настроено на русский язык, здесь будет русский текст</string>
+</resources>
